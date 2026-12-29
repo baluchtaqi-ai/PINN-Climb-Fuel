@@ -145,6 +145,4 @@ was chosen earlier on these same flights.
 `data/opensky_35_flights.csv`: 35 A321 climbs from the OpenSky Climbing Aircraft Dataset
 (R. Alligier and D. Gianazza, *Transp. Res. C*, vol. 96, 2018). `data/paper_table3.csv`: Table 3 of the paper.
 
-## Use of AI
 
-Claude wrote the code and this README. The extension topic was chosen by the student.
